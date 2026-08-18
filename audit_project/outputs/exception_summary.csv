@@ -1,0 +1,8 @@
+check_name,exception_count,pct_of_total
+Duplicate transaction_id,200,0.995
+Negative quantity,40,0.199
+Price outlier (>3 std dev from category mean),22,0.109
+Zero transaction amount,30,0.149
+Missing customer_id,50,0.249
+Date outside fiscal window (2025),40,0.199
+Invalid region code,15,0.075
